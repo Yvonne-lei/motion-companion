@@ -1,0 +1,169 @@
+/* Fit the home and active workout to the available viewport without clipping controls. */
+.mode-hub { padding: 0 clamp(12px, 2.4vw, 36px) 16px; min-height: 100svh; }
+.mode-hub-header { height: 56px; }
+.mode-hub-heading { max-width: 860px; padding: clamp(16px, 3vh, 30px) 0 18px; }
+.mode-hub-heading h1 { font-size: clamp(24px, 3vw, 36px); }
+.mode-hub-heading p { font-size: 13px; }
+.mode-choice-layout { height: clamp(320px, calc(100svh - 230px), 680px); }
+.mode-choice { min-height: 0; }
+.mode-choice-media { min-height: 0; }
+.mode-choice-media > img, .mode-choice-media > video { position: absolute; inset: 0; }
+.mode-choice-copy { padding: 0 20px 18px; }
+
+.fitness-session-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.fitness-session-actions > button { grid-column: auto; font-size: 11px; }
+.fitness-session-actions > .fitness-finish-session { grid-column: 1 / -1; margin-top: 0; }
+.fitness-step-session { padding-bottom: 12px; }
+.fitness-step-session .fitness-header { height: 48px; }
+.fitness-step-session .fitness-steps { min-height: 42px; }
+.fitness-step-session .fitness-steps span { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.fitness-step-session .fitness-steps span::after { display: none; }
+.fitness-session { padding-top: 10px; }
+.fitness-session-topbar { min-height: 40px; margin-bottom: 8px; }
+.fitness-session-topbar strong { font-size: 13px; }
+.fitness-session-topbar span { font-size: 10px; }
+.fitness-session-topbar button { min-height: 36px; font-size: 12px; }
+.fitness-camera-layout { grid-template-columns: minmax(0, 1fr) 320px; align-items: stretch; }
+.fitness-camera { min-height: 0; }
+.fitness-session-panel { display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: 6px; padding: 10px; }
+.fitness-session-panel > * { min-width: 0; }
+.fitness-camera-counter { grid-column: 1 / -1; display: grid; grid-template-columns: 80px minmax(0, 1fr); align-items: center; gap: 4px 10px; padding: 10px; margin: 0; }
+.fitness-camera-counter > span { grid-column: 1 / -1; font-size: 12px; }
+.fitness-camera-counter > strong { grid-column: 1; grid-row: 2 / 4; font-size: 46px; line-height: 1.15; }
+.fitness-camera-counter > strong small { font-size: 13px; margin-left: 4px; }
+.fitness-camera-counter p { grid-column: 2; margin: 0; font-size: 11px; line-height: 1.5; }
+.fitness-camera-counter > small { grid-column: 2; font-size: 10px; }
+.fitness-counter-adjust { grid-column: 1 / -1; margin-top: 3px; gap: 6px; }
+.fitness-counter-adjust button { min-width: 36px; min-height: 34px; font-size: 20px; }
+.fitness-voice-toggle { grid-column: 1 / -1; margin-top: 2px; font-size: 11px; }
+.fitness-session-panel .fitness-timer-display { min-height: 64px; }
+.fitness-session-panel .fitness-timer-display strong { font-size: 40px; }
+.fitness-session-panel .fitness-timer-display span { font-size: 11px; }
+.fitness-session-stats { gap: 4px; }
+.fitness-session-stats span { min-height: 40px; font-size: 10px; }
+.fitness-session-stats b { font-size: 13px; }
+.fitness-session-panel .fitness-workout-sequence,
+.fitness-session-panel .fitness-set-progress,
+.fitness-session-panel .fitness-session-music,
+.fitness-session-actions { grid-column: 1 / -1; }
+.fitness-workout-sequence { padding: 3px 0; }
+.fitness-set-progress { gap: 5px; padding: 3px 0; }
+.fitness-set-progress > span { font-size: 11px; }
+.fitness-session-music { min-height: 40px; padding: 5px 8px; }
+.fitness-session-music strong { font-size: 11px; }
+.fitness-session-music small { font-size: 10px; }
+.fitness-pose-feedback { font-size: 12px; }
+.fitness-live-calories { font-size: 12px; }
+.fitness-camera-empty { padding: 16px 16px 64px; gap: 8px; }
+.fitness-camera-empty p { font-size: 12px; }
+.fitness-camera-empty button { min-height: 40px; font-size: 12px; }
+.fitness-ready-overlay { bottom: 58px; min-height: 70px; padding: 12px; }
+
+@media (min-width: 761px) {
+  .fitness-step-plan { padding-bottom: 16px; }
+  .fitness-step-plan .fitness-header { height: 48px; }
+  .fitness-step-plan .fitness-steps { min-height: 42px; }
+  .fitness-camera-layout { min-height: max(490px, calc(100svh - 160px)); }
+  .fitness-step-detail { padding-bottom: 16px; }
+  .fitness-step-detail .fitness-screen { width: min(1100px, calc(100% - 40px)); padding-top: 16px; }
+  .fitness-step-detail .fitness-demo { min-height: 0; }
+  .fitness-step-detail .fitness-demo-instructions { min-height: 280px; height: 100%; padding: 24px; }
+  .fitness-step-detail .fitness-coach-note { padding: 10px 12px; margin-top: 8px; }
+  .fitness-step-detail .fitness-detail-metrics { margin: 12px 0; }
+  .fitness-step-detail .fitness-primary-action { margin-top: 14px; }
+  .fitness-step-plan .fitness-screen { width: min(1100px, calc(100% - 40px)); padding-top: 16px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px 16px; align-items: center; }
+  .fitness-step-plan .fitness-screen > * { min-width: 0; }
+  .fitness-step-plan .fitness-plan-summary { grid-column: 1; order: 0; }
+  .fitness-step-plan .fitness-plan-tools { grid-column: 2; order: 0; }
+  .fitness-step-plan .fitness-plan-heading { grid-column: 1; order: 1; }
+  .fitness-step-plan .fitness-today-card { grid-column: 2; order: 1; }
+  .fitness-step-plan .fitness-circuit-note, .fitness-step-plan .calendar-rest-message { grid-column: 1 / -1; order: 2; }
+  .fitness-step-plan .fitness-plan-list { grid-column: 1 / -1; order: 3; }
+  .fitness-step-plan .fitness-music-picker { grid-column: 1; order: 4; grid-template-columns: minmax(0, 1fr) minmax(100px, 1fr) auto; }
+  .fitness-step-plan .fitness-primary-action { grid-column: 2; order: 4; }
+  .fitness-step-plan .fitness-history-preview { grid-column: 1 / -1; order: 5; }
+  .fitness-step-plan .fitness-backup-panel { grid-column: 1 / -1; order: 6; }
+  .fitness-step-plan .fitness-equipment-onboarding { grid-column: 1 / -1; order: -1; }
+  .fitness-step-plan .fitness-plan-summary > div { min-height: 68px; }
+  .fitness-step-plan .fitness-plan-tools { margin: 10px 0; gap: 10px; }
+  .fitness-step-plan .fitness-plan-tools button { padding: 10px 14px; }
+  .fitness-step-plan .fitness-plan-heading { margin: 10px 0 8px; }
+  .fitness-step-plan .fitness-plan-heading h1 { font-size: 23px; }
+  .fitness-step-plan .fitness-today-card { padding: 12px 16px; margin: 10px 0; }
+  .fitness-step-plan .fitness-today-card p { margin-top: 4px; }
+  .fitness-step-plan .fitness-plan-list { grid-template-columns: 1fr 1fr; }
+  .fitness-step-plan .fitness-plan-list article { min-height: 64px; grid-template-columns: 24px minmax(0, 1fr) 32px 32px; gap: 8px; }
+  .fitness-step-plan .fitness-plan-list article > .fitness-order { grid-column: 1; grid-row: 1 / 3; }
+  .fitness-step-plan .fitness-plan-list article > div { grid-column: 2; grid-row: 1; }
+  .fitness-step-plan .fitness-plan-list article p { grid-row: 2; grid-column: 2 / -1; justify-content: flex-start; }
+  .fitness-step-plan .fitness-plan-list article button { grid-row: 1; grid-column: 3; }
+  .fitness-step-plan .fitness-plan-list article button:last-child { grid-column: 4; }
+  .fitness-step-plan .fitness-circuit-note { margin-bottom: 8px; padding: 8px 12px; }
+  .fitness-step-plan .fitness-primary-action { margin-top: 10px; min-height: 42px; }
+  .fitness-step-plan .fitness-music-picker { margin-top: 10px; padding: 8px 12px; }
+  .fitness-step-plan .fitness-history-preview { margin-top: 10px; }
+  .fitness-step-plan .fitness-history-preview:not([open]) { display: block; padding: 8px 12px; }
+}
+
+@media (min-width: 761px) and (max-width: 980px) {
+  .mode-choice-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr) 70px; }
+  .music-side-entry { min-height: 0; padding: 10px 16px; }
+}
+
+/* Let large desktop screens show useful training content and recent records. */
+@media (min-width: 1100px) and (min-height: 800px) {
+  .fitness-step-plan .fitness-screen { min-height: calc(100svh - 126px); align-content: start; gap: clamp(12px, 1.6vh, 24px) 16px; }
+  .fitness-step-plan .fitness-plan-list { gap: 12px; }
+  .fitness-step-plan .fitness-plan-list article { min-height: clamp(84px, 11vh, 140px); padding: 16px; }
+  .fitness-step-plan .fitness-plan-list article strong { font-size: 15px; }
+  .fitness-step-plan .fitness-plan-list article small, .fitness-step-plan .fitness-plan-list article p { font-size: 12px; }
+  .fitness-step-plan .fitness-history-preview[open] { min-height: 110px; max-height: 240px; overflow-y: auto; padding: 16px; }
+}
+
+@media (max-width: 760px) {
+  .mode-hub-heading { padding: 18px 0 16px; }
+  .mode-hub-heading h1 { font-size: 25px; }
+  .mode-hub-heading p { font-size: 12px; }
+  .mode-choice-layout { height: auto; grid-template-columns: 1fr; gap: 10px; }
+  .mode-choice { grid-template-columns: 32% minmax(0, 1fr); grid-template-rows: auto; min-height: 156px; }
+  .mode-choice-media { min-height: 156px; }
+  .mode-choice-copy { margin-top: 0; padding: 16px 14px; gap: 5px; }
+  .mode-choice-copy h2 { font-size: 22px; }
+  .mode-choice-copy p { min-height: 0; font-size: 11px; }
+  .mode-choice-copy > strong { margin-top: 0; padding-top: 8px; }
+  .mode-choice-media::after { inset: 0 0 0 auto; width: 35%; height: 100%; background: linear-gradient(90deg, transparent, #121715); }
+  .mode-choice-index { top: 12px; left: 12px; }
+  .music-side-entry { grid-column: auto; display: grid; grid-template-columns: auto 1fr auto; align-items: center; min-height: 64px; padding: 10px 14px; gap: 10px; }
+  .music-side-entry > span, .music-side-entry p { display: none; }
+  .music-side-entry > strong { font-size: 12px; }
+  .music-side-entry a { width: auto; padding: 0 10px; font-size: 11px; }
+  .fitness-camera-layout { grid-template-columns: 1fr; gap: 8px; }
+  .fitness-camera { min-height: clamp(180px, 29svh, 280px); }
+  .fitness-session-panel { grid-template-columns: 1fr 1fr; gap: 6px; padding: 8px; }
+  .fitness-camera-counter { grid-column: 1; grid-row: 1 / 3; grid-template-columns: 52px minmax(0, 1fr); padding: 7px; gap: 4px; }
+  .fitness-camera-counter > span { font-size: 10px; gap: 4px; }
+  .fitness-camera-counter > strong { font-size: 34px; }
+  .fitness-camera-counter p { font-size: 10px; }
+  .fitness-camera-counter > small { font-size: 9px; }
+  .fitness-counter-adjust button { min-width: 30px; min-height: 32px; }
+  .fitness-counter-adjust span { font-size: 10px; }
+  .fitness-voice-toggle { font-size: 10px; gap: 4px; }
+  .fitness-session-panel .fitness-timer-display { grid-column: 2; grid-row: 1; min-height: 76px; }
+  .fitness-session-stats { grid-column: 2; grid-row: 2; }
+  .fitness-session-stats span { min-height: 42px; font-size: 9px; }
+  .fitness-session-panel .fitness-workout-sequence { padding: 1px 0; }
+  .fitness-session-actions > button { min-height: 36px; }
+  .fitness-camera-empty { padding: 12px 12px 48px; gap: 6px; }
+  .fitness-camera-empty > svg { display: none; }
+  .fitness-camera-empty strong { font-size: 14px; }
+  .fitness-camera-empty p { font-size: 11px; }
+  .fitness-camera-empty button { min-height: 34px; }
+  .fitness-pose-feedback { bottom: 8px; left: 8px; max-width: calc(100% - 16px); padding: 6px 8px; font-size: 11px; }
+  .fitness-ready-overlay { bottom: 45px; min-height: 60px; }
+}
+
+@media (max-width: 380px) {
+  .mode-hub-heading h1 { font-size: 22px; }
+  .mode-choice { grid-template-columns: 27% minmax(0, 1fr); }
+  .mode-choice-copy { padding: 12px; }
+}

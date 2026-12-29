@@ -1,0 +1,307 @@
+:root {
+  --motion-bg: #0b0f0e;
+  --motion-surface: #121715;
+  --motion-raised: #1b211e;
+  --motion-border: #303a35;
+  --motion-accent: #c8ff3d;
+  --motion-text: #f4f7f2;
+  --motion-muted: #a1ada6;
+  color-scheme: dark;
+}
+
+body { background: var(--motion-bg); }
+.mode-hub, .fitness-app, .media-library-page, .motion-demo {
+  color: var(--motion-text);
+  background: var(--motion-bg);
+  font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+  letter-spacing: 0;
+}
+:where(.mode-hub, .fitness-app, .media-library-page, .motion-demo) :focus-visible {
+  outline: 2px solid var(--motion-accent);
+  outline-offset: 4px;
+}
+.mode-hub-brand > span, .motion-brand-mark, .library-brand > span {
+  border: 1px solid var(--motion-accent);
+  border-radius: 6px;
+  color: #10150a;
+  background: var(--motion-accent);
+  box-shadow: none;
+}
+.motion-brand .motion-brand-mark { color: #10150a; }
+.mode-choice-dance:hover { border-color: var(--motion-accent); }
+.mode-choice-copy > span,
+.mode-choice-dance .mode-choice-copy > span { color: var(--motion-accent); }
+.mode-choice-copy > strong { border-top-color: var(--motion-border); }
+.music-side-entry { background: var(--motion-surface); }
+.music-side-entry > svg { color: var(--motion-accent); }
+.fitness-primary-action { box-shadow: none; }
+.fitness-primary-action:hover:not(:disabled) { background: #d8ff79; border-color: #d8ff79; }
+
+.library-header {
+  border-color: var(--motion-border);
+  background: rgba(11,15,14,.96);
+}
+.library-tabs { border-color: var(--motion-border); border-radius: 6px; background: #0b100e; }
+.library-tabs button { color: var(--motion-muted); border-radius: 3px; }
+.library-tabs button.is-active { color: var(--motion-accent); background: #232e19; box-shadow: none; }
+.library-quick-start,
+.start-track-challenge,
+.save-uploaded-track,
+.camera-start-button {
+  border-color: var(--motion-accent);
+  border-radius: 5px;
+  color: #10150a;
+  background: var(--motion-accent);
+  box-shadow: none;
+}
+.library-track-card {
+  --track-accent: var(--motion-accent);
+  border-color: var(--motion-border);
+  border-radius: 6px;
+  background: var(--motion-surface);
+}
+.library-track-card:nth-child(3n + 2),
+.library-track-card:nth-child(3n + 3) { --track-accent: var(--motion-accent); }
+.library-track-card.is-selected {
+  border-color: var(--motion-accent);
+  background: #1b2417;
+  box-shadow: inset 3px 0 0 var(--motion-accent);
+}
+.track-card-copy span,
+.selected-track-copy p { color: var(--motion-muted); }
+.track-cover { display: grid; place-items: center; background: #222c1c; }
+.track-cover > video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.track-placeholder { color: var(--motion-accent); }
+.selected-track-panel {
+  border-color: var(--motion-border);
+  background: var(--motion-surface);
+}
+.selected-track-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--motion-border);
+  border-radius: 6px;
+  background: #1c2618;
+  box-shadow: none;
+}
+.selected-track-art > video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #050706;
+}
+.selected-track-art > img { filter: none; object-fit: cover; }
+.selected-track-disc { display: none; }
+.preview-track { border-color: #485341; border-radius: 5px; background: #192018; }
+.upload-form { border-color: var(--motion-border); background: var(--motion-surface); box-shadow: none; }
+.text-field input { border-color: #3c473f; border-radius: 4px; background: #0b100e; }
+.media-drop-zone { border-color: #46523f; border-radius: 6px; background: #0e140f; }
+.media-drop-zone.has-file { border-color: var(--motion-accent); background: #1b2615; }
+.media-drop-zone > span { color: var(--motion-accent); background: #26321c; }
+.library-click-ring { border-color: var(--motion-accent); box-shadow: 0 0 12px rgba(200,255,61,.3); }
+.challenge-loading { color: var(--motion-text); background: var(--motion-bg); }
+
+.motion-stage {
+  border-color: var(--motion-border);
+  background: var(--motion-surface);
+}
+.motion-stage::before { content: "DANCE / MOTION TRAINING"; color: var(--motion-muted); }
+.stage-beam, .stage-floor { display: none; }
+.camera-feed { border-color: #3b473e; background: #080c09; }
+.camera-feed-empty { background: #0c110f; }
+.camera-feed-empty > span { border-color: #3a4930; color: var(--motion-accent); background: #1c2915; }
+.camera-feed-empty p { color: var(--motion-muted); }
+.camera-feed-empty > strong { text-shadow: none; }
+.camera-corner-title { opacity: .2; }
+.camera-corner-title strong { text-shadow: none; }
+.follow-video-zone { border-color: var(--motion-border); background: transparent; }
+.follow-video-mini { border-color: #3b473e; box-shadow: none; background: #000; }
+.screen-topline, .follow-video-status { background: rgba(10,15,11,.92); }
+.camera-score-hud { border-color: #4e6138; background: rgba(11,17,10,.94); box-shadow: none; }
+.camera-score-hud strong,
+.live-score-number,
+.score-rank-dial strong,
+.result-grade,
+.combo-module strong,
+.beat-judgment strong { text-shadow: none; }
+.motion-console { border-color: var(--motion-border); background: var(--motion-surface); }
+.arcade-score-hud { border-color: var(--motion-border); border-left-color: var(--motion-accent); background: #0c110f; box-shadow: none; }
+.score-rank-dial::before { background: #131b12; }
+.motion-demo .play-control, .motion-demo .score-toggle, .motion-demo .camera-control {
+  border: 1px solid #3a473c;
+  border-radius: 5px;
+  background: #192018;
+  box-shadow: none;
+}
+.motion-demo .play-control::before, .motion-demo .play-control::after,
+.motion-demo .score-toggle::before, .motion-demo .score-toggle::after { display: none; }
+.motion-demo .magic-border-beam, .motion-demo .magic-control-ripple { display: none; }
+.fitness-rest-overlay strong, .fitness-countdown-overlay strong { font-size: 88px; }
+.fitness-today-card {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 18px 0; padding: 20px; border: 1px solid #394827; border-radius: 16px;
+  background: linear-gradient(115deg, #1c2515, #111812);
+}
+.fitness-today-card strong { color: #e7f4d4; font-size: 18px; }
+.fitness-today-card p, .fitness-history-preview > p { color: #a7b09e; font-size: 13px; line-height: 1.7; }
+.fitness-today-card button { flex-shrink: 0; color: #c8ff3d; background: #26321a; border: 1px solid #465930; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+.fitness-history-preview { margin-top: 24px; }
+.fitness-history-preview summary { display: flex; align-items: center; gap: 8px; cursor: pointer; color: #dbe8ce; }
+.fitness-demo-instructions { min-height: 320px; padding: 42px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 18px; color: #c8ff3d; }
+.fitness-demo-instructions p { color: #d5dfce; line-height: 1.9; max-width: 30ch; }
+.fitness-demo-instructions small { color: #a7b09e; }
+.fitness-licensed-demo { margin: 0; padding: 24px; }
+.fitness-demo .fitness-licensed-demo img { position: static; width: 100%; height: 300px; object-fit: contain; background: #e8ece4; }
+.fitness-licensed-demo figcaption { margin-top: 14px; color: #a7b09e; font-size: 12px; line-height: 1.8; }
+.fitness-licensed-demo a { color: #c8ff3d; }
+.fitness-plan-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+.fitness-plan-tools button { display: flex; align-items: center; gap: 12px; padding: 18px; color: #c8ff3d; background: #151c13; border: 1px solid #34422b; border-radius: 12px; text-align: left; cursor: pointer; }
+.fitness-plan-tools button span { flex: 1; display: grid; gap: 5px; }
+.fitness-plan-tools small { color: #abb6a0; font-size: 12px; }
+.fitness-backup-panel, .calendar-editor { padding: 24px; margin: 20px 0; background: #111812; border: 1px solid #34422b; border-radius: 16px; }
+.fitness-backup-panel h2, .calendar-editor h2 { color: #eff5e8; font-size: 20px; margin: 0 0 12px; }
+.fitness-backup-panel p, .calendar-editor p { color: #abb6a0; font-size: 13px; line-height: 1.8; }
+.fitness-backup-panel > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
+.fitness-backup-panel button { display: grid; gap: 10px; padding: 18px; background: #202b19; border: 1px solid #435534; color: #c8ff3d; border-radius: 10px; cursor: pointer; text-align: left; }
+.fitness-backup-panel button small { color: #b6c0ac; line-height: 1.6; }
+.calendar-week-nav { display: flex; justify-content: space-between; align-items: center; margin: 28px 0 16px; }
+.calendar-week-nav strong { color: #eef5e6; font-size: 20px; }
+.calendar-week-nav small { color: #a5af9a; font-size: 13px; }
+.calendar-week-nav button, .calendar-exercise-row > button { color: #c8ff3d; border: 1px solid #3a4930; background: #1d2718; padding: 10px; border-radius: 8px; cursor: pointer; }
+.calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.calendar-days button { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 16px 10px; background: #182016; color: #e5efd9; border: 1px solid #37432e; border-radius: 12px; cursor: pointer; text-align: left; }
+.calendar-days button strong { font-size: 24px; }
+.calendar-days button small { color: #a5b396; font-size: 11px; line-height: 1.6; }
+.calendar-days button span { font-size: 12px; }
+.calendar-days button.is-selected { border-color: #c8ff3d; background: #29351b; box-shadow: inset 0 0 0 1px #c8ff3d; }
+.calendar-days button.is-rest:not(.is-selected) { background: #111612; border-color: #293128; }
+.calendar-editor-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.calendar-editor-heading small { color: #b5c49e; }
+.calendar-editor-heading h2 { margin-top: 8px; }
+.calendar-editor-heading > strong { color: #c8ff3d; font-size: 16px; white-space: nowrap; }
+.calendar-editor fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.calendar-controls { display: flex; gap: 16px; margin: 20px 0; flex-wrap: wrap; }
+.calendar-controls label, .calendar-exercise-row label { display: grid; gap: 8px; color: #bcc8ae; font-size: 12px; min-width: 0; }
+.calendar-editor select, .calendar-editor input[type="number"] { background: #0c120c; color: #eff5e8; border: 1px solid #3a4930; border-radius: 8px; padding: 12px; width: 100%; min-width: 0; }
+.calendar-controls select { min-width: 130px; }
+.calendar-exercise-row { display: grid; grid-template-columns: 2fr 1fr 1fr auto; align-items: end; gap: 12px; padding: 14px 0; border-bottom: 1px solid #293524; }
+.calendar-field-hint { color: #a6b09c; font-size: 12px; line-height: 1.8; }
+.calendar-rest-message { padding: 24px; border-left: 3px solid #c8ff3d; color: #d4e3bf; background: #1b2515; line-height: 1.9; }
+.calendar-record-note { background: #222b1b; padding: 14px; border-radius: 8px; }
+.calendar-add, .calendar-regenerate button { color: #c8ff3d; background: #25301b; border: 1px solid #465833; border-radius: 8px; padding: 12px 16px; cursor: pointer; margin-top: 18px; }
+.calendar-save-notice { min-height: 24px; }
+.calendar-editor p.calendar-save-notice { color: #c8ff3d; }
+.calendar-regenerate { margin-top: 0; color: #acb69f; font-size: 13px; }
+.calendar-regenerate summary { cursor: pointer; }
+.fitness-result-mark.is-partial { background: #202c18; color: #c2d5a6; box-shadow: none; }
+.fitness-equipment-picker { border: 1px solid #3b4b2d; background: #151e11; border-radius: 14px; padding: 20px; margin: 22px 0; }
+.fitness-equipment-picker legend { padding: 0 8px; color: #dcebc9; font-weight: 700; }
+.fitness-equipment-picker p { color: #b1bea2; font-size: 13px; margin: 0 0 16px; line-height: 1.7; }
+.fitness-equipment-picker label { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border: 1px solid #3e5030; background: #1e2916; border-radius: 10px; color: #d9e6ca; margin: 0 12px 12px 0; cursor: pointer; }
+.fitness-equipment-picker label:has(input:checked) { color: #c8ff3d; border-color: #a8d535; background: #293b18; }
+.fitness-equipment-picker input, .fitness-voice-toggle input { accent-color: #c8ff3d; width: 17px; height: 17px; }
+.fitness-equipment-picker > small { display: block; color: #9eaf8d; font-size: 12px; line-height: 1.7; }
+.fitness-equipment-onboarding { border: 1px solid #465735; padding: 18px; border-radius: 16px; background: #141d10; margin-bottom: 24px; }
+.fitness-equipment-onboarding .fitness-equipment-picker { margin: 0; border: 0; padding: 10px; }
+.fitness-equipment-onboarding > p { color: #b6c7a4; font-size: 12px; line-height: 1.8; }
+.fitness-equipment-onboarding > button { background: #c8ff3d; color: #152008; padding: 13px 18px; border: 0; border-radius: 9px; cursor: pointer; font-weight: 700; }
+.fitness-camera-counter { padding: 18px; background: #172110; border: 1px solid #486031; border-radius: 14px; margin-bottom: 16px; text-align: center; }
+.fitness-camera-counter > span { display: flex; align-items: center; justify-content: center; gap: 8px; color: #c1d4a5; font-size: 13px; }
+.fitness-camera-counter > strong { display: block; color: #c8ff3d; font-size: 64px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.fitness-camera-counter > strong small { color: #b6c5a6; font-size: 16px; margin-left: 8px; }
+.fitness-camera-counter p { margin: 6px 0 12px; color: #d1e2bb; font-size: 12px; line-height: 1.7; }
+.fitness-camera-counter > small { color: #9dad8d; font-size: 11px; }
+.fitness-counter-adjust { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; }
+.fitness-counter-adjust button { background: #26361a; color: #c8ff3d; border: 1px solid #496036; border-radius: 8px; font-size: 23px; min-width: 42px; min-height: 42px; cursor: pointer; }
+.fitness-counter-adjust button:disabled { opacity: .35; cursor: default; }
+.fitness-counter-adjust span { color: #acbc9a; font-size: 11px; }
+.fitness-voice-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; color: #c9d9b7; font-size: 12px; margin-top: 18px; cursor: pointer; }
+.fitness-pose-feedback.is-warning { border: 1px solid #b89a47; background: #332b17; color: #ffdc8a; }
+.fitness-session-panel .fitness-timer-display strong { font-size: 64px; }
+.training-calendar button:disabled { opacity: .4; cursor: default; }
+@media (max-width: 680px) {
+  .calendar-days { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .calendar-days button { gap: 8px; }
+  .calendar-days button:last-child { grid-column: 1 / -1; }
+  .fitness-plan-tools { grid-template-columns: 1fr; }
+  .fitness-backup-panel > div { grid-template-columns: 1fr; }
+  .calendar-editor { padding: 18px; }
+  .calendar-exercise-row { grid-template-columns: 1fr 1fr auto; gap: 8px; }
+  .calendar-exercise-row label:first-child { grid-column: 1 / -1; }
+}
+.motion-demo .play-control:hover, .motion-demo .score-toggle:hover {
+  border-color: #8baf42;
+  background: #202a1c;
+  box-shadow: none;
+}
+.motion-demo .play-control.is-active,
+.motion-demo .camera-control.is-active,
+.motion-demo .score-toggle:has(input:checked) {
+  border-color: var(--motion-accent);
+  background: #26321a;
+  box-shadow: none;
+}
+.motion-demo .play-control > svg, .motion-demo .score-toggle svg { filter: none; }
+.motion-demo .score-toggle input:checked + i { background: #698c28; box-shadow: none; }
+.motion-demo .score-toggle > span > span { white-space: nowrap; }
+.result-panel { border-color: var(--motion-border); background: #111812; box-shadow: 0 24px 90px #0009; }
+.result-panel::before, .result-panel::after { opacity: .15; }
+.result-controls button, .result-controls a { border-radius: 5px; box-shadow: none; }
+.result-controls button:hover { box-shadow: none; }
+
+@media (max-width: 680px) {
+  .library-header { gap: 12px; }
+  .library-brand strong { font-size: 16px; }
+  .selected-track-art { aspect-ratio: 1; }
+}
+
+.fitness-load-guide { margin: 0 0 12px; padding: 10px 14px; background: #11180e; border: 1px solid #35432a; border-radius: 10px; color: #bec9b2; font-size: 12px; line-height: 1.65; }
+.fitness-load-guide summary { color: #c8ff3d; cursor: pointer; }
+.fitness-load-guide label { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.fitness-load-guide select { color: #eff5e8; background: #0c120c; border: 1px solid #3a4930; border-radius: 6px; padding: 6px 10px; }
+.fitness-load-guide a { color: #c8ff3d; }
+
+/* Separate music libraries; exercise songs keep an explicit playback order. */
+.music-mode-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px auto 20px; max-width: 1400px; }
+.music-mode-links a { padding: 9px 15px; border-radius: 24px; border: 1px solid #35422d; color: #aaba9e; font-size: 12px; text-decoration: none; }
+.music-mode-links a[aria-current="page"] { color: #c8ff3d; background: #202a15; border-color: #718f2c; }
+.exercise-music-library { width: min(960px, calc(100% - 32px)); margin: 0 auto; padding: 26px 0 42px; color: #eff5e8; }
+.exercise-music-library > header { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.exercise-music-library > header a, .exercise-music-library > header span { display: inline-flex; gap: 7px; align-items: center; color: #b9c5ad; font-size: 12px; text-decoration: none; }
+.exercise-music-library > header span { color: #c8ff3d; font-size: 10px; letter-spacing: 1px; }
+.exercise-playlist-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: radial-gradient(ellipse at right top, #25371c, #111710 65%); padding: 26px; border: 1px solid #34422b; border-radius: 18px; }
+.exercise-playlist-heading small { color: #c8ff3d; font-size: 10px; letter-spacing: 1.5px; }
+.exercise-playlist-heading h1 { margin: 8px 0 12px; font-size: clamp(25px, 4vw, 36px); }
+.exercise-playlist-heading p { margin: 5px 0; color: #a7b69b; font-size: 12px; line-height: 1.7; }
+.exercise-upload-music { position: relative; flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; padding: 13px 17px; border-radius: 10px; background: #c8ff3d; color: #111808; cursor: pointer; font-size: 13px; font-weight: 750; }
+.exercise-upload-music input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.exercise-upload-music.is-busy { opacity: .5; }
+.exercise-music-notice { color: #afbf9e; min-height: 20px; margin: 17px 0; font-size: 12px; }
+.exercise-playlist { display: grid; gap: 9px; list-style: none; padding: 0; margin: 0; }
+.exercise-playlist li { display: flex; align-items: center; gap: 14px; padding: 15px; border: 1px solid #2b3826; border-radius: 12px; background: #11180f; }
+.playlist-position { color: #63745a; font-size: 12px; font-variant-numeric: tabular-nums; }
+.exercise-playlist button { display: inline-grid; place-items: center; border: 1px solid #35452b; background: #1a2413; color: #c8ff3d; border-radius: 8px; height: 36px; width: 36px; cursor: pointer; }
+.exercise-playlist button:hover:enabled { background: #334523; }
+.exercise-playlist button:disabled { opacity: .25; cursor: default; }
+.playlist-track-name { flex: 1; display: grid; gap: 5px; min-width: 0; }
+.playlist-track-name strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+.playlist-track-name small { color: #839778; font-size: 11px; }
+.playlist-order-controls { display: flex; gap: 6px; }
+.exercise-playlist-empty { display: grid; justify-items: center; padding: 46px 16px; color: #839778; text-align: center; }
+.exercise-playlist-empty h2 { color: #d2dfc5; font-size: 18px; }
+.exercise-playlist-empty p { font-size: 12px; }
+.exercise-playlist-start { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 15px; margin-top: 22px; border-radius: 10px; text-decoration: none; background: #c8ff3d; color: #101708; font-size: 14px; font-weight: 750; }
+@media (max-width: 600px) {
+  .exercise-playlist-heading { align-items: flex-start; flex-direction: column; padding: 20px; gap: 16px; }
+  .exercise-playlist li { gap: 8px; padding: 11px 9px; }
+  .exercise-playlist button { height: 32px; width: 30px; }
+  .playlist-order-controls { gap: 4px; }
+  .playlist-position { font-size: 10px; }
+  .playlist-track-name strong { font-size: 12px; }
+  .exercise-music-library > header span { font-size: 8px; letter-spacing: 0; }
+}
